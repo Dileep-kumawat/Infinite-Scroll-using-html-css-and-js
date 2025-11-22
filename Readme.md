@@ -18,7 +18,7 @@ A smooth, modern infinite-scroll web app built with **HTML, CSS, and JavaScript*
 
 ## 🔗 Live Demo
 
-> 🌐 **Live Link:** []()
+> 🌐 **Live Link:** [https://dileep-kumawat.github.io/Infinite-Scroll-using-html-css-and-js/](https://dileep-kumawat.github.io/Infinite-Scroll-using-html-css-and-js/)
 
 ---
 
@@ -103,7 +103,7 @@ observer.observe(document.querySelector("#sentinel"));
 1. **Clone the repo**
 
 ```sh
-git clone 
+git clone https://github.com/Dileep-kumawat/Infinite-Scroll-using-html-css-and-js.git
 ```
 
 2. **Open the project**
